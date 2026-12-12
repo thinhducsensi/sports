@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="playlist-update" tvg-name="🕒 Cập nhật 03:15 13/12" group-title="🕒 Cập nhật 03:15 13/12",🕒 Cập nhật 03:15 13/12
+#EXTINF:-1 tvg-id="playlist-update" tvg-name="🕒 Cập nhật 03:31 13/12" group-title="🕒 Cập nhật 03:31 13/12",🕒 Cập nhật 03:31 13/12
 http://127.0.0.1/
 #EXTINF:-1 tvg-id="sport-83b7f3732246" tvg-name="Angers SCO vs RC Strasbourg Alsace" tvg-logo="https://img.cltvap.cc/football/team/78e28dea2dc74d2c94116589d17a0363.png" group-title="Gà Vàng 33",🔴 [02:45] 13/12 ⚽ Angers SCO vs RC Strasbourg Alsace (Gà Siêu Bệu) • French Ligue 1 [HLS]
 #EXTGRP:Gà Vàng 33
@@ -731,6 +731,11 @@ https://live05.yefpwmc.app/live/87547578_tsc.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://cola.tv/
 https://live05.wecile.app/live/87547578.flv
+#EXTINF:-1 tvg-id="sport-a96f02b5956f" tvg-name="PEC Zwolle vs Excelsior" tvg-logo="https://img.cltvap.cc/football/team/4e806cd5495e72600ef1123c1c138aa0.png!w80" group-title="CoLaTV",🔴 [03:00] 13/12 ⚽ PEC Zwolle vs Excelsior • Giải Bóng đá Vô địch Quốc gia Hà Lan [HLS]
+#EXTGRP:CoLaTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://cola.tv/
+https://live.hztx2020.com/live/13995651_a68782f8a7e798ee1e23988e9595aa3a_autoChange.m3u8?auth_key=1797121586-0-0-ccd181f04adf810874dfc1bba62f1e74
 #EXTINF:-1 tvg-id="sport-6b7d1d24b622" tvg-name="Real Betis Balompié vs CLB Racing Santander" tvg-logo="https://img.cltvap.cc/football/team/018e260ad68bdad741c61e3171c4c608.png!w80" group-title="CoLaTV",🔴 [03:00] 13/12 ⚽ Real Betis Balompié vs CLB Racing Santander (BLV SODA) • Giải Bóng đá Vô địch Quốc gia Tây Ban Nha [HLS]
 #EXTGRP:CoLaTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -2245,6 +2250,18 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
 #EXTGRP:Chuối Chiên
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
+#EXTINF:-1 tvg-id="sport-fd55e4466758" tvg-name="River Plate vs Rosario Central" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131432_50059ef8.png" group-title="Chuối Chiên",[04:00] 13/12 ⚽ River Plate vs Rosario Central (Trốc Tru) • VĐQG Argentina [HLS]
+#EXTGRP:Chuối Chiên
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
+#EXTINF:-1 tvg-id="sport-dadfd483d5af" tvg-name="River Plate vs Rosario Central" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131432_50059ef8.png" group-title="Chuối Chiên",[04:00] 13/12 ⚽ River Plate vs Rosario Central (Trốc Tru) • VĐQG Argentina [HLS]
+#EXTGRP:Chuối Chiên
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
+#EXTINF:-1 tvg-id="sport-7d3af4f6126d" tvg-name="River Plate vs Rosario Central" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131432_50059ef8.png" group-title="Chuối Chiên",[04:00] 13/12 ⚽ River Plate vs Rosario Central (Trốc Tru) • VĐQG Argentina [FHD • HLS]
+#EXTGRP:Chuối Chiên
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8
 #EXTINF:-1 tvg-id="sport-b1facd493d4b" tvg-name="New England Revolution vs Charlotte" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131606_f4f3db91.png" group-title="Chuối Chiên",[06:30] 13/12 ⚽ New England Revolution vs Charlotte (Chuối Nhỏ) • Major League Soccer [HLS]
 #EXTGRP:Chuối Chiên
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
@@ -2431,17 +2448,17 @@ https://pzhgifbkllliv.vcdn.cloud/1796928632_hd/1796928632_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797096732_hd/1797096732_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-602f8daea118" tvg-name="Philadelphia 76ers vs Orlando Magic" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/7f086c864d1e283b7862a756f0b88373.png" group-title="Giờ Vàng",[07:30] 13/12 🏀 Philadelphia 76ers vs Orlando Magic (Ben) • National Basketball Association [HLS]
+#EXTINF:-1 tvg-id="sport-f43f602e56b7" tvg-name="Philadelphia 76ers vs Orlando Magic" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/7f086c864d1e283b7862a756f0b88373.png" group-title="Giờ Vàng",[07:30] 13/12 🏀 Philadelphia 76ers vs Orlando Magic (Ben) • National Basketball Association [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797096752_hd/1797096752_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-93ccb54717fb" tvg-name="Cleveland Cavaliers vs Golden State Warriors" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d4d48671e1b8c3830897ac4f6604ea9a.png" group-title="Giờ Vàng",[08:00] 13/12 🏀 Cleveland Cavaliers vs Golden State Warriors (Vịt) • National Basketball Association [HLS]
+#EXTINF:-1 tvg-id="sport-532fd02a5721" tvg-name="Cleveland Cavaliers vs Golden State Warriors" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d4d48671e1b8c3830897ac4f6604ea9a.png" group-title="Giờ Vàng",[08:00] 13/12 🏀 Cleveland Cavaliers vs Golden State Warriors (Vịt) • National Basketball Association [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797096779_hd/1797096779_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-ee044bf80e57" tvg-name="Miami Heat vs New York Knicks" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png" group-title="Giờ Vàng",[08:30] 13/12 🏀 Miami Heat vs New York Knicks (Điếc) • National Basketball Association [HLS]
+#EXTINF:-1 tvg-id="sport-0ca267515ba8" tvg-name="Miami Heat vs New York Knicks" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png" group-title="Giờ Vàng",[08:30] 13/12 🏀 Miami Heat vs New York Knicks (Điếc) • National Basketball Association [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -2451,7 +2468,7 @@ https://pzhgifbkllliv.vcdn.cloud/1797096802_hd/1797096802_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797096824_hd/1797096824_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-685267261c2d" tvg-name="Utah Jazz vs Denver Nuggets" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/a0f2371dad505780cccd4cba8baa0610.png" group-title="Giờ Vàng",[09:30] 13/12 🏀 Utah Jazz vs Denver Nuggets (Nem) • National Basketball Association [HLS]
+#EXTINF:-1 tvg-id="sport-2059a76cf811" tvg-name="Utah Jazz vs Denver Nuggets" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/a0f2371dad505780cccd4cba8baa0610.png" group-title="Giờ Vàng",[09:30] 13/12 🏀 Utah Jazz vs Denver Nuggets (Nem) • National Basketball Association [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -2511,12 +2528,12 @@ https://pzhgifbkllliv.vcdn.cloud/1796996753_hd/1796996753_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1796929155_hd/1796929155_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-67b3bc2bd15b" tvg-name="UFC 335: Oliveira vs. Lopes" tvg-logo="https://static.flashscore.com/res/image/data/nsupZSXI-vVn3VZOE.png" group-title="Giờ Vàng",[05:00] 13/12 🥊 UFC 335: Oliveira vs. Lopes (Cầy) • UFC 335: Oliveira vs. Lopes [HLS]
+#EXTINF:-1 tvg-id="sport-23cb77b2c0cd" tvg-name="UFC 335: Oliveira vs. Lopes" tvg-logo="https://static.flashscore.com/res/image/data/nsupZSXI-vVn3VZOE.png" group-title="Giờ Vàng",[05:00] 13/12 🥊 UFC 335: Oliveira vs. Lopes (Cầy) • UFC 335: Oliveira vs. Lopes [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://tntlrahk96liv.vcdn.cloud/1796728413_hd/1796728413_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-4409f5e9165c" tvg-name="WTT Finals 2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNo_h9xOiW23E75l2FH7XQxlx1uwMpnNbjqWwjJSgE6g&amp;s=10" group-title="Giờ Vàng",[10:00] 13/12 🏓 WTT Finals 2026 (Bee) • WTT Finals 2026 Bóng bàn [HLS]
+#EXTINF:-1 tvg-id="sport-cd2bd1ef945c" tvg-name="WTT Finals 2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNo_h9xOiW23E75l2FH7XQxlx1uwMpnNbjqWwjJSgE6g&amp;s=10" group-title="Giờ Vàng",[10:00] 13/12 🏓 WTT Finals 2026 (Bee) • WTT Finals 2026 Bóng bàn [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -2546,173 +2563,173 @@ https://pzhgifbkllliv.vcdn.cloud/1796997637_hd/1796997637_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1796997713_hd/1796997713_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-550ff4009945" tvg-name="SK Rapid Wien vs SV Ried" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9whl5eryox/image/small" group-title="XoilacXTH",🔴 [01:30] 13/12 ⚽ SK Rapid Wien vs SV Ried • VĐQG Áo [FLV]
+#EXTINF:-1 tvg-id="sport-99d8a73b5824" tvg-name="Sampdoria vs Vicenza" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhdj6md7o/image/small" group-title="XoilacXTH",🔴 [01:30] 13/12 ⚽ Sampdoria vs Vicenza • Hạng 2 Ý [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel75.flv?wsSecret=f987450a7b38dedd48e4b44e98808ba8&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-a1cfe1c234ad" tvg-name="Sampdoria vs Vicenza" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhdj6md7o/image/small" group-title="XoilacXTH",🔴 [01:30] 13/12 ⚽ Sampdoria vs Vicenza • Hạng 2 Ý [FLV]
+https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=4742c8e20b2969d861622074ac9fdc3d&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-6937bffce9ec" tvg-name="Vasas FC vs Ujpest FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4xd6m0ve/image/small" group-title="XoilacXTH",🔴 [01:30] 13/12 ⚽ Vasas FC vs Ujpest FC • VĐQG Hungary [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=168603456dc92bc84fe39076b8c875e8&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-8ba688141449" tvg-name="Vasas FC vs Ujpest FC" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4xd6m0ve/image/small" group-title="XoilacXTH",🔴 [01:30] 13/12 ⚽ Vasas FC vs Ujpest FC • VĐQG Hungary [FLV]
+https://live1.quickscoreboardz.com/live/channel35.flv?wsSecret=aa152d75bffb6eb8ec8e1922ff2752e9&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-d2df96576dd7" tvg-name="Metz vs Reims" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehwner510/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ Metz vs Reims • Ligue 2 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel35.flv?wsSecret=8980ee91b0553190413ada8fc7fefcb7&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-6e6e66a3d3d3" tvg-name="Metz vs Reims" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehwner510/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ Metz vs Reims • Ligue 2 [FLV]
+https://live1.quickscoreboardz.com/live/channel36.flv?wsSecret=b0f33c0aa72123c37421c99be755ce83&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-af62847744a3" tvg-name="Nữ FAR Rabat vs Nữ Naegohyang" tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzghp4p7q82w/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ Nữ FAR Rabat vs Nữ Naegohyang • FIFA Women Champions Cup [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel36.flv?wsSecret=a7a0be7e60a9fee10552f25623bb99a3&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-14604d0c59ab" tvg-name="Nữ FAR Rabat vs Nữ Naegohyang" tvg-logo="https://imgts.sportpulseapiz.com/football/team/zp5rzghp4p7q82w/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ Nữ FAR Rabat vs Nữ Naegohyang • FIFA Women Champions Cup [FLV]
+https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=d42c4cd50c433165a5b6c81ad8966a81&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-7b8b8e656c31" tvg-name="GV San Jose vs In. Petrolero" tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hjg68qo9j/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ GV San Jose vs In. Petrolero • VĐQG Bolivia [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=b379bbdbac1fb1c0b46d4bcba417cc8a&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-1ffe7b34680e" tvg-name="GV San Jose vs In. Petrolero" tvg-logo="https://imgts.sportpulseapiz.com/football/team/318q66hjg68qo9j/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ GV San Jose vs In. Petrolero • VĐQG Bolivia [FLV]
+https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=e05caaefd5e98829c24e7de865133c5f&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-52c6adcd2978" tvg-name="Real Tomayapo vs UD Vinto" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhey0nqwzv/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ Real Tomayapo vs UD Vinto • VĐQG Bolivia [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=5b4b9392d159a743c5e75034cf3035fa&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-d6840d87d486" tvg-name="Real Tomayapo vs UD Vinto" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhey0nqwzv/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ Real Tomayapo vs UD Vinto • VĐQG Bolivia [FLV]
+https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=3aea582a12bf9bebe4a9d013e017e57e&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-2be74f444e37" tvg-name="CR Belouizdad vs Red Arrows" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4hkoeq86p/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ CR Belouizdad vs Red Arrows • Cúp Liên đoàn CAF [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=b58487f7b3feb8171a66ed962c9823fa&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-6e7e1c637571" tvg-name="CR Belouizdad vs Red Arrows" tvg-logo="https://imgts.sportpulseapiz.com/football/team/e4wyrn4hkoeq86p/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ CR Belouizdad vs Red Arrows • Cúp Liên đoàn CAF [FLV]
+https://live1.quickscoreboardz.com/live/channel78.flv?wsSecret=276f2ca2ddd680a522d05f5c85784d32&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-6fbdac0a6335" tvg-name="Club A.B.Boliviano vs Nacional Potosi" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghpdxlr6od/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ Club A.B.Boliviano vs Nacional Potosi • VĐQG Bolivia [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel78.flv?wsSecret=dcca12ca5e6ef59bf38ec2f80213c47c&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-feb2c369003a" tvg-name="Club A.B.Boliviano vs Nacional Potosi" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghpdxlr6od/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 ⚽ Club A.B.Boliviano vs Nacional Potosi • VĐQG Bolivia [FLV]
+https://live1.quickscoreboardz.com/live/channel79.flv?wsSecret=ead60b99cf1656cd6591e5e787a37ac7&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-9dd842392a17" tvg-name="Slask Wroclaw vs Gornik Zabrze" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghz1omoep/image/small" group-title="XoilacXTH",🔴 [02:15] 13/12 ⚽ Slask Wroclaw vs Gornik Zabrze • VĐQG Ba Lan [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel79.flv?wsSecret=7fe376742f2eaef38b7ab0d92dab853c&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-aa0a7400e9f6" tvg-name="Slask Wroclaw vs Gornik Zabrze" tvg-logo="https://imgts.sportpulseapiz.com/football/team/9dn1m1ghz1omoep/image/small" group-title="XoilacXTH",🔴 [02:15] 13/12 ⚽ Slask Wroclaw vs Gornik Zabrze • VĐQG Ba Lan [FLV]
-#EXTGRP:XoilacXTH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=49d3560840adea068b461d2af63b304b&wsABSTime=1797149754
+https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=1bc98a51bafa62890192e289a0c25be7&wsABSTime=1797150667
 #EXTINF:-1 tvg-id="sport-087c6c4fc9b1" tvg-name="Dynamo Dresden vs Energie Cottbus" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zh9w9ql07/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 ⚽ Dynamo Dresden vs Energie Cottbus • Bundesliga 2 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel21.flv
-#EXTINF:-1 tvg-id="sport-04998afdb520" tvg-name="Dynamo Dresden vs Energie Cottbus" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zh9w9ql07/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 ⚽ Dynamo Dresden vs Energie Cottbus • Bundesliga 2 [FLV]
+#EXTINF:-1 tvg-id="sport-96ca07958747" tvg-name="Dynamo Dresden vs Energie Cottbus" tvg-logo="https://imgts.sportpulseapiz.com/football/team/v2y8m4zh9w9ql07/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 ⚽ Dynamo Dresden vs Energie Cottbus • Bundesliga 2 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001797106554-0-0-bdff9875bfb4b9da6e67c88cb6fa9f76
+https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001797107467-0-0-1f9da8f6e4b787ada47f7b9d6e903d6d
 #EXTINF:-1 tvg-id="sport-47774ab66c22" tvg-name="Young Boys vs Lausanne Sports" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhddxqwzv/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 ⚽ Young Boys vs Lausanne Sports • VĐQG Thụy Sĩ [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel10.flv
-#EXTINF:-1 tvg-id="sport-e5eea3b4c810" tvg-name="Young Boys vs Lausanne Sports" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhddxqwzv/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 ⚽ Young Boys vs Lausanne Sports • VĐQG Thụy Sĩ [FLV]
+#EXTINF:-1 tvg-id="sport-1b93f2e3543d" tvg-name="Young Boys vs Lausanne Sports" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhddxqwzv/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 ⚽ Young Boys vs Lausanne Sports • VĐQG Thụy Sĩ [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001797106554-0-0-7170998df09f3fcf5f8c16738cc8fabd
-#EXTINF:-1 tvg-id="sport-a37a2226034b" tvg-name="Nữ Alaves vs Nữ Real Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hxzxxrz84/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 ⚽ Nữ Alaves vs Nữ Real Madrid • VĐQG Nữ Tây Ban Nha [FLV]
+https://live1920.myloventransitcdn.com/livecdn/channel-10.flv?auth_key=3000001797107467-0-0-2f5d6cf37be36a886c9814a79ff7d9b0
+#EXTINF:-1 tvg-id="sport-5a067f610603" tvg-name="Nữ Alaves vs Nữ Real Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hxzxxrz84/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 ⚽ Nữ Alaves vs Nữ Real Madrid • VĐQG Nữ Tây Ban Nha [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=1432fd0786c92301e088813bcfc63a47&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-cf403b4fead7" tvg-name="Angers vs Strasbourg" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjggr8k0/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Angers vs Strasbourg • Ligue 1 [FLV]
-#EXTGRP:XoilacXTH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel12.flv
-#EXTINF:-1 tvg-id="sport-6d4d08977f6a" tvg-name="Angers vs Strasbourg" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjggr8k0/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Angers vs Strasbourg • Ligue 1 [FLV]
-#EXTGRP:XoilacXTH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001797106554-0-0-12a2828e4c039fdfee06fe840acdaf61
+https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=cf3b54cb97b9c8e3987abb1ed6039c99&wsABSTime=1797150667
 #EXTINF:-1 tvg-id="sport-eb04d6b51dd4" tvg-name="OGC Nice vs RC Lens" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7h5oeqdyj/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ OGC Nice vs RC Lens • Ligue 1 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel11.flv
-#EXTINF:-1 tvg-id="sport-548251c04a2a" tvg-name="OGC Nice vs RC Lens" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7h5oeqdyj/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ OGC Nice vs RC Lens • Ligue 1 [FLV]
+#EXTINF:-1 tvg-id="sport-f3aaaaa9b057" tvg-name="OGC Nice vs RC Lens" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p3glrw7h5oeqdyj/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ OGC Nice vs RC Lens • Ligue 1 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001797106554-0-0-3af04f2d247bf89c7bdc24377d5026e1
-#EXTINF:-1 tvg-id="sport-07ddbcd7a160" tvg-name="Como vs Bologna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hnz4q0j6/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Como vs Bologna • Serie A [FLV]
+https://live1920.myloventransitcdn.com/livecdn/channel-11.flv?auth_key=3000001797107467-0-0-51326f22b3a87e6f3d70e78b7a1c9fcd
+#EXTINF:-1 tvg-id="sport-cf403b4fead7" tvg-name="Angers vs Strasbourg" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjggr8k0/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Angers vs Strasbourg • Ligue 1 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=847622f861f26cf1ef00e7570d8a023d&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-92fec0f53806" tvg-name="Como vs Bologna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hnz4q0j6/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Como vs Bologna • Serie A [FLV]
+https://live3979.zundrixmediapipeline.com/live/channel12.flv
+#EXTINF:-1 tvg-id="sport-ad92d2daeb0b" tvg-name="Angers vs Strasbourg" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphjggr8k0/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Angers vs Strasbourg • Ligue 1 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1920.myloventransitcdn.com/livecdn/channel-6.flv?auth_key=3000001797106554-0-0-fe23c045531c0bb4cb64c90cfca61aca
+https://live1920.myloventransitcdn.com/livecdn/channel-12.flv?auth_key=3000001797107467-0-0-e4267987c00ffd86037e7c9e4c2112c4
+#EXTINF:-1 tvg-id="sport-de2f80fd7aad" tvg-name="Como vs Bologna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hnz4q0j6/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Como vs Bologna • Serie A [FLV]
+#EXTGRP:XoilacXTH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=2b3897cbbca8c91dbc85ae918ea55f5d&wsABSTime=1797150667
+#EXTINF:-1 tvg-id="sport-ba6bd4f63181" tvg-name="Como vs Bologna" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hnz4q0j6/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Como vs Bologna • Serie A [FLV]
+#EXTGRP:XoilacXTH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+https://live1920.myloventransitcdn.com/livecdn/channel-6.flv?auth_key=3000001797107467-0-0-6f15f108cd05320d1dc6b0b0e37a7f75
 #EXTINF:-1 tvg-id="sport-7fb968589e8c" tvg-name="Brest vs Troyes" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghdn7m0ve/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Brest vs Troyes • Ligue 1 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel22.flv
-#EXTINF:-1 tvg-id="sport-d44bf8a72ec8" tvg-name="Brest vs Troyes" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghdn7m0ve/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Brest vs Troyes • Ligue 1 [FLV]
+#EXTINF:-1 tvg-id="sport-bb019b363fc7" tvg-name="Brest vs Troyes" tvg-logo="https://imgts.sportpulseapiz.com/football/team/p4jwq2ghdn7m0ve/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Brest vs Troyes • Ligue 1 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001797106554-0-0-f0560419c5eae66b64a3cdd9f24aa7dd
+https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001797107467-0-0-7afa6d3e8c49dd3ff9fd290f7495149d
 #EXTINF:-1 tvg-id="sport-b4aa42787bb1" tvg-name="Le Havre FC vs Le Mans" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hnj7mojx/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Le Havre FC vs Le Mans • Ligue 1 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel24.flv
-#EXTINF:-1 tvg-id="sport-7d163167e929" tvg-name="Le Havre FC vs Le Mans" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hnj7mojx/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Le Havre FC vs Le Mans • Ligue 1 [FLV]
+#EXTINF:-1 tvg-id="sport-de8d5df89b26" tvg-name="Le Havre FC vs Le Mans" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hnj7mojx/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Le Havre FC vs Le Mans • Ligue 1 [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001797106554-0-0-c874163c37bfa5eec83516e81b61e4eb
-#EXTINF:-1 tvg-id="sport-312a17892c0a" tvg-name="SK Beveren vs Cercle Brugge" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hlngq0j6/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ SK Beveren vs Cercle Brugge • VĐQG Bỉ [FLV]
+https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001797107467-0-0-63eefb0d65b10038965e6f9dbc2c77ef
+#EXTINF:-1 tvg-id="sport-189676968e2b" tvg-name="SK Beveren vs Cercle Brugge" tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hlngq0j6/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ SK Beveren vs Cercle Brugge • VĐQG Bỉ [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=9e9fb6dd9be50ef2c9c9d7afffe62301&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-a5b20d8cf63a" tvg-name="Real Betis vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhz9nqg8n/image/small" group-title="XoilacXTH",🔴 [03:00] 13/12 ⚽ Real Betis vs Racing Santander • La Liga [FLV]
+https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=72b12381cce806b4ad67c2b62693640d&wsABSTime=1797150667
+#EXTINF:-1 tvg-id="sport-7695ceaad85a" tvg-name="Zulte-Waregem vs Standard Liege" tvg-logo="https://imgts.sportpulseapiz.com/football/team/yl5ergphj66r8k0/image/small" group-title="XoilacXTH",🔴 [02:45] 13/12 ⚽ Zulte-Waregem vs Standard Liege • VĐQG Bỉ [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=f0507f4b1fd736fef725325e71155519&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-7855fbecca13" tvg-name="Real Betis vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhz9nqg8n/image/small" group-title="XoilacXTH",🔴 [03:00] 13/12 ⚽ Real Betis vs Racing Santander • La Liga [FLV]
+https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=a7226b4ee49e4596af03febc5f629205&wsABSTime=1797150667
+#EXTINF:-1 tvg-id="sport-9d3f10f73d72" tvg-name="Real Betis vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhz9nqg8n/image/small" group-title="XoilacXTH",🔴 [03:00] 13/12 ⚽ Real Betis vs Racing Santander • La Liga [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001797106554-0-0-17decbe2ba66c864280252e951749173
-#EXTINF:-1 tvg-id="sport-d969a4c7f7df" tvg-name="Nữ Chamalierois vs Nữ RC Cannes" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/p4jwq23h2ojr0ve/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 🏐 Nữ Chamalierois vs Nữ RC Cannes • Ligue A Women [FLV]
+https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=a963381820bcbd90db3205fac2ad8b22&wsABSTime=1797150667
+#EXTINF:-1 tvg-id="sport-eaee8f60a194" tvg-name="Real Betis vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/team/d23xmvkhz9nqg8n/image/small" group-title="XoilacXTH",🔴 [03:00] 13/12 ⚽ Real Betis vs Racing Santander • La Liga [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel83.flv?wsSecret=8495839e43f40781765ea9094e7c3fd4&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-dd4c4c98e795" tvg-name="Swidnik vs Czarni Radom" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/4zp5rzdhvxoq82w/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 🏐 Swidnik vs Czarni Radom • TAURON I. Liga [FLV]
+https://live1920.myloventransitcdn.com/livecdn/channel-1.flv?auth_key=3000001797107467-0-0-0e5b7403e03868c7a85462f73b23d6c4
+#EXTINF:-1 tvg-id="sport-c778ddb08eca" tvg-name="Nữ Chamalierois vs Nữ RC Cannes" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/p4jwq23h2ojr0ve/image/small" group-title="XoilacXTH",🔴 [02:00] 13/12 🏐 Nữ Chamalierois vs Nữ RC Cannes • Ligue A Women [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=5c43cee85ef6e2bbc2e9f44e1b060e5e&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-71db1b755dc5" tvg-name="Ferro Carril Oeste vs Monteros" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/4jwq23h470o7r0v/image/small" group-title="XoilacXTH",[04:00] 13/12 🏐 Ferro Carril Oeste vs Monteros • Copa ACLAV [FLV]
+https://live1.quickscoreboardz.com/live/channel83.flv?wsSecret=4d51ed07bbce683a107b67d6e9761fdc&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-871d4df1aa02" tvg-name="Swidnik vs Czarni Radom" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/4zp5rzdhvxoq82w/image/small" group-title="XoilacXTH",🔴 [02:30] 13/12 🏐 Swidnik vs Czarni Radom • TAURON I. Liga [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=e55420a00cd17fa477faf3020fca3515&wsABSTime=1797149754
-#EXTINF:-1 tvg-id="sport-1b15d054c032" tvg-name="Nữ Peru vs Nữ Uni. Deportes" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/vl7oqddh5v8q510/image/small" group-title="XoilacXTH",[05:00] 13/12 🏐 Nữ Peru vs Nữ Uni. Deportes • LNSV Women [FLV]
+https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=8de21cf1ae82174caae9c8077dcac028&wsABSTime=1797150666
+#EXTINF:-1 tvg-id="sport-3d9fd4cacc29" tvg-name="Ferro Carril Oeste vs Monteros" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/4jwq23h470o7r0v/image/small" group-title="XoilacXTH",[04:00] 13/12 🏐 Ferro Carril Oeste vs Monteros • Copa ACLAV [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=5b32d9e5255bed5d22d0eade09a9836b&wsABSTime=1797149754
+https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=9399bc28021d11748bdc7f3727fb8264&wsABSTime=1797150667
+#EXTINF:-1 tvg-id="sport-c53c6d1c9287" tvg-name="Nữ Peru vs Nữ Uni. Deportes" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/vl7oqddh5v8q510/image/small" group-title="XoilacXTH",[05:00] 13/12 🏐 Nữ Peru vs Nữ Uni. Deportes • LNSV Women [FLV]
+#EXTGRP:XoilacXTH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=cfc8fedee7311ef1823248cd06fd6356&wsABSTime=1797150667
 #EXTINF:-1 tvg-id="sport-e2bdeb6876f8" tvg-name="Nữ Vakifbank vs Nữ Osasco" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhx01r8k0/image/small" group-title="XoilacXTH",[06:00] 13/12 🏐 Nữ Vakifbank vs Nữ Osasco • Club World Championship Women [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel33.flv
-#EXTINF:-1 tvg-id="sport-3c3e9f78b8ba" tvg-name="Nữ Vakifbank vs Nữ Osasco" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhx01r8k0/image/small" group-title="XoilacXTH",[06:00] 13/12 🏐 Nữ Vakifbank vs Nữ Osasco • Club World Championship Women [FLV]
+#EXTINF:-1 tvg-id="sport-c19e9c5a7a50" tvg-name="Nữ Vakifbank vs Nữ Osasco" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhx01r8k0/image/small" group-title="XoilacXTH",[06:00] 13/12 🏐 Nữ Vakifbank vs Nữ Osasco • Club World Championship Women [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1920.myloventransitcdn.com/livecdn/channel-33.flv?auth_key=3000001797106554-0-0-146b264da682d04fd5088c44387e6b26
+https://live1920.myloventransitcdn.com/livecdn/channel-33.flv?auth_key=3000001797107467-0-0-f2e439644d3f5daf412eb751dffab94e
