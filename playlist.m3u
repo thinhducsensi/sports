@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="playlist-update" tvg-name="🕒 Cập nhật 07:15 17/12" group-title="🕒 Cập nhật 07:15 17/12",🕒 Cập nhật 07:15 17/12
+#EXTINF:-1 tvg-id="playlist-update" tvg-name="🕒 Cập nhật 07:31 17/12" group-title="🕒 Cập nhật 07:31 17/12",🕒 Cập nhật 07:31 17/12
 http://127.0.0.1/
 #EXTINF:-1 tvg-id="sport-406a5464be09" tvg-name="Atletico Bucaramanga vs Independiente Santa Fe" tvg-logo="https://img.cltvap.cc/football/team/70c92764e181ce7abe6176c411a93fe3.png" group-title="Gà Vàng 33",🔴 [07:30] 17/12 ⚽ Atletico Bucaramanga vs Independiente Santa Fe (Gà Siêu Son) • Categoría Primera A [HLS]
 #EXTGRP:Gà Vàng 33
@@ -466,6 +466,11 @@ https://live05.yefpwmc.app/live/59444581_tsc.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://cola.tv/
 https://live05.wecile.app/live/59444581.flv
+#EXTINF:-1 tvg-id="sport-b413ce5605ec" tvg-name="Bucaramanga vs CLB Santa Fe" tvg-logo="https://img.cltvap.cc/football/team/70c92764e181ce7abe6176c411a93fe3.png!w80" group-title="CoLaTV",🔴 [07:30] 17/12 ⚽ Bucaramanga vs CLB Santa Fe • Giải vô địch quốc gia Colombia [HLS]
+#EXTGRP:CoLaTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://cola.tv/
+https://live.hztx2020.com/live/14794438_5d7f26678d297df6ab939c1c4248e81d_autoChange.m3u8?auth_key=1797481863-0-0-1e226cda72946736b92da5935ec831d3
 #EXTINF:-1 tvg-id="sport-c6574fbdadbd" tvg-name="Boston Celtics vs Washington Wizards" tvg-logo="https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80" group-title="CoLaTV",🔴 [07:00] 17/12 🏀 Boston Celtics vs Washington Wizards (BLV Cozy) • Hiệp hội Bóng rổ Quốc gia [HLS]
 #EXTGRP:CoLaTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -511,11 +516,6 @@ https://live05.yefpwmc.app/live/82054853_tsc.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://cola.tv/
 https://live05.wecile.app/live/82054853.flv
-#EXTINF:-1 tvg-id="sport-9d4646320c3f" tvg-name="Toronto Raptors vs San Antonio Spurs" tvg-logo="https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80" group-title="CoLaTV",🔴 [07:30] 17/12 🏀 Toronto Raptors vs San Antonio Spurs • Hiệp hội Bóng rổ Quốc gia
-#EXTGRP:CoLaTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://cola.tv/
-https
 #EXTINF:-1 tvg-id="sport-eed69c326920" tvg-name="Memphis Grizzlies vs Miami Heat" tvg-logo="https://img.cltvap.cc/basketball/team/5150102b33043405b63b2e7c72759fa8.png!w80" group-title="CoLaTV",[08:00] 17/12 🏀 Memphis Grizzlies vs Miami Heat (BLV 247) • Hiệp hội Bóng rổ Quốc gia [HLS]
 #EXTGRP:CoLaTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -1586,6 +1586,18 @@ https://live05.yefpwmc.app/live/87547578_tsc.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://cola.tv/
 https://live05.wecile.app/live/87547578.flv
+#EXTINF:-1 tvg-id="sport-95ebf900a2a4" tvg-name="Bucaramanga vs Santa Fe" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png" group-title="Chuối Chiên",🔴 [07:30] 17/12 ⚽ Bucaramanga vs Santa Fe (Chuối Kem) • VĐQG Colombia [HLS]
+#EXTGRP:Chuối Chiên
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
+#EXTINF:-1 tvg-id="sport-388602e42100" tvg-name="Bucaramanga vs Santa Fe" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png" group-title="Chuối Chiên",🔴 [07:30] 17/12 ⚽ Bucaramanga vs Santa Fe (Chuối Kem) • VĐQG Colombia [HLS]
+#EXTGRP:Chuối Chiên
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
+#EXTINF:-1 tvg-id="sport-5026e1a17e44" tvg-name="Bucaramanga vs Santa Fe" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png" group-title="Chuối Chiên",🔴 [07:30] 17/12 ⚽ Bucaramanga vs Santa Fe (Chuối Kem) • VĐQG Colombia [FHD • HLS]
+#EXTGRP:Chuối Chiên
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
 #EXTINF:-1 tvg-id="sport-288617915959" tvg-name="Indiana Pacers vs Golden State Warriors" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/3a8c9a8a304f078913c60b52698ab585.png" group-title="Giờ Vàng",🔴 [07:00] 17/12 🏀 Indiana Pacers vs Golden State Warriors (Cận) • National Basketball Association [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -1631,22 +1643,22 @@ https://pzhgifbkllliv.vcdn.cloud/1797440114_hd/1797440114_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797439756_hd/1797439756_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-ded881fa7602" tvg-name="Memphis Grizzlies vs Miami Heat" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/1a66910c422c9a4be29bde3618ff8af5.png" group-title="Giờ Vàng",[08:00] 17/12 🏀 Memphis Grizzlies vs Miami Heat (Mason) • National Basketball Association [HLS]
+#EXTINF:-1 tvg-id="sport-ddcab8f164a7" tvg-name="Memphis Grizzlies vs Miami Heat" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/1a66910c422c9a4be29bde3618ff8af5.png" group-title="Giờ Vàng",[08:00] 17/12 🏀 Memphis Grizzlies vs Miami Heat (Mason) • National Basketball Association [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797439797_hd/1797439797_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-6533b7eafc07" tvg-name="New Orleans Pelicans vs New York Knicks" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png" group-title="Giờ Vàng",[08:00] 17/12 🏀 New Orleans Pelicans vs New York Knicks (Mickey) • National Basketball Association [HLS]
+#EXTINF:-1 tvg-id="sport-2e3420e19532" tvg-name="New Orleans Pelicans vs New York Knicks" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png" group-title="Giờ Vàng",[08:00] 17/12 🏀 New Orleans Pelicans vs New York Knicks (Mickey) • National Basketball Association [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797439965_hd/1797439965_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-a840fc1e85e0" tvg-name="Oklahoma City Thunder vs Sacramento Kings" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/75c31ec2c28ab86f2f54563667653426.png" group-title="Giờ Vàng",[08:00] 17/12 🏀 Oklahoma City Thunder vs Sacramento Kings (Cầy) • National Basketball Association [HLS]
+#EXTINF:-1 tvg-id="sport-9c9b2efa7247" tvg-name="Oklahoma City Thunder vs Sacramento Kings" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/75c31ec2c28ab86f2f54563667653426.png" group-title="Giờ Vàng",[08:00] 17/12 🏀 Oklahoma City Thunder vs Sacramento Kings (Cầy) • National Basketball Association [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797439855_hd/1797439855_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-26fa43f3860e" tvg-name="Minnesota Timberwolves vs Los Angeles Lakers" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e97782502546bad80da0347446a3a311.png" group-title="Giờ Vàng",[09:30] 17/12 🏀 Minnesota Timberwolves vs Los Angeles Lakers (Cận) • National Basketball Association [HLS]
+#EXTINF:-1 tvg-id="sport-e12d1b86ae48" tvg-name="Minnesota Timberwolves vs Los Angeles Lakers" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e97782502546bad80da0347446a3a311.png" group-title="Giờ Vàng",[09:30] 17/12 🏀 Minnesota Timberwolves vs Los Angeles Lakers (Cận) • National Basketball Association [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -1656,7 +1668,7 @@ https://pzhgifbkllliv.vcdn.cloud/1797440163_hd/1797440163_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797440952_hd/1797440952_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-e1c6d6ae498a" tvg-name="Ulsan Hyundai Mobis Phoebus vs Wonju Dongbu Promy" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e22caa597076764dd0d04b55d46f764e.png" group-title="Giờ Vàng",[17:00] 17/12 🏀 Ulsan Hyundai Mobis Phoebus vs Wonju Dongbu Promy (Mickey) • Korea Basketball League [HLS]
+#EXTINF:-1 tvg-id="sport-5e92ee77f0bd" tvg-name="Ulsan Hyundai Mobis Phoebus vs Wonju Dongbu Promy" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e22caa597076764dd0d04b55d46f764e.png" group-title="Giờ Vàng",[17:00] 17/12 🏀 Ulsan Hyundai Mobis Phoebus vs Wonju Dongbu Promy (Mickey) • Korea Basketball League [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -1671,12 +1683,12 @@ https://pzhgifbkllliv.vcdn.cloud/1797441009_hd/1797441009_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797441036_hd/1797441036_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-b839d996aaa4" tvg-name="Hapoel Tel-Aviv vs Zalgiris" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/3cf0f296f43dd0a1184d339fd24c97af.png" group-title="Giờ Vàng",[01:00] 18/12 🏀 Hapoel Tel-Aviv vs Zalgiris (Chồn) • EuroLeague [HLS]
+#EXTINF:-1 tvg-id="sport-a9b6a32006cf" tvg-name="Hapoel Tel-Aviv vs Zalgiris" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/3cf0f296f43dd0a1184d339fd24c97af.png" group-title="Giờ Vàng",[01:00] 18/12 🏀 Hapoel Tel-Aviv vs Zalgiris (Chồn) • EuroLeague [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797213985_hd/1797213985_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-98b8f6cf222c" tvg-name="PSM Makassar vs Garudayaksa" tvg-logo="https://images.keovip88.net/images/teams/psm-makassar.png" group-title="Giờ Vàng",[15:30] 17/12 ⚽ PSM Makassar vs Garudayaksa (Điếc) • VĐQG Indonesia [HLS]
+#EXTINF:-1 tvg-id="sport-7b331faadada" tvg-name="PSM Makassar vs Garudayaksa" tvg-logo="https://images.keovip88.net/images/teams/psm-makassar.png" group-title="Giờ Vàng",[15:30] 17/12 ⚽ PSM Makassar vs Garudayaksa (Điếc) • VĐQG Indonesia [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -1686,7 +1698,7 @@ https://pzhgifbkllliv.vcdn.cloud/1797440585_hd/1797440585_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797440614_hd/1797440614_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-e303c729b671" tvg-name="Hồng Lĩnh Hà Tĩnh vs Ninh Bình FC" tvg-logo="https://images.keovip88.net/images/teams/hong-linh-ha-tinh.png" group-title="Giờ Vàng",[18:00] 17/12 ⚽ Hồng Lĩnh Hà Tĩnh vs Ninh Bình FC (Súp) • V-League [HLS]
+#EXTINF:-1 tvg-id="sport-b0a299acf9a9" tvg-name="Hồng Lĩnh Hà Tĩnh vs Ninh Bình FC" tvg-logo="https://images.keovip88.net/images/teams/hong-linh-ha-tinh.png" group-title="Giờ Vàng",[18:00] 17/12 ⚽ Hồng Lĩnh Hà Tĩnh vs Ninh Bình FC (Súp) • V-League [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -1711,7 +1723,7 @@ https://pzhgifbkllliv.vcdn.cloud/1797440791_hd/1797440791_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797440854_hd/1797440854_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-993b96dbca07" tvg-name="Công An Hà Nội vs Hải Phòng" tvg-logo="https://images.keovip88.net/images/teams/cong-an-ha-noi.png" group-title="Giờ Vàng",[19:15] 17/12 ⚽ Công An Hà Nội vs Hải Phòng (Tỵ) • V-League [HLS]
+#EXTINF:-1 tvg-id="sport-2a37f9dd4d9c" tvg-name="Công An Hà Nội vs Hải Phòng" tvg-logo="https://images.keovip88.net/images/teams/cong-an-ha-noi.png" group-title="Giờ Vàng",[19:15] 17/12 ⚽ Công An Hà Nội vs Hải Phòng (Tỵ) • V-League [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -1756,12 +1768,12 @@ https://pzhgifbkllliv.vcdn.cloud/1797322321_hd/1797322321_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797322346_hd/1797322346_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-af6bbf09625c" tvg-name="Gent vs Brann" tvg-logo="https://images.keovip88.net/images/teams/kaa-gent.png" group-title="Giờ Vàng",[03:00] 18/12 ⚽ Gent vs Brann (Hứa) • Europa Conference League [HLS]
+#EXTINF:-1 tvg-id="sport-244614b20714" tvg-name="Gent vs Brann" tvg-logo="https://images.keovip88.net/images/teams/kaa-gent.png" group-title="Giờ Vàng",[03:00] 18/12 ⚽ Gent vs Brann (Hứa) • Europa Conference League [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797322379_hd/1797322379_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-8677bc3fdffa" tvg-name="Crvena Zvezda vs Trabzonspor" tvg-logo="https://images.keovip88.net/images/teams/crvena-zvezda.png" group-title="Giờ Vàng",[03:00] 18/12 ⚽ Crvena Zvezda vs Trabzonspor (Cú) • Europa Conference League [HLS]
+#EXTINF:-1 tvg-id="sport-fa152f9dc4d0" tvg-name="Crvena Zvezda vs Trabzonspor" tvg-logo="https://images.keovip88.net/images/teams/crvena-zvezda.png" group-title="Giờ Vàng",[03:00] 18/12 ⚽ Crvena Zvezda vs Trabzonspor (Cú) • Europa Conference League [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -1771,7 +1783,7 @@ https://pzhgifbkllliv.vcdn.cloud/1797322405_hd/1797322405_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797322436_hd/1797322436_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-f6229c777868" tvg-name="Atalanta vs Mjallby AIF" tvg-logo="https://images.keovip88.net/images/teams/atalanta.png" group-title="Giờ Vàng",[03:00] 18/12 ⚽ Atalanta vs Mjallby AIF (Bee) • Europa Conference League [HLS]
+#EXTINF:-1 tvg-id="sport-26628e3ec747" tvg-name="Atalanta vs Mjallby AIF" tvg-logo="https://images.keovip88.net/images/teams/atalanta.png" group-title="Giờ Vàng",[03:00] 18/12 ⚽ Atalanta vs Mjallby AIF (Bee) • Europa Conference League [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -1781,12 +1793,12 @@ https://pzhgifbkllliv.vcdn.cloud/1797322464_hd/1797322464_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797441231_hd/1797441231_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-b1d5d621d917" tvg-name="Kryon Esports vs MeatZn" tvg-logo="https://liquipedia.net/commons/images/thumb/e/ed/VALORANT_allmode.png/61px-VALORANT_allmode.png" group-title="Giờ Vàng",[18:00] 17/12 🎮 Kryon Esports vs MeatZn (Ngu) • VCT 2027: Pacific Kickoff - Last Chance [HLS]
+#EXTINF:-1 tvg-id="sport-c862449d2a6b" tvg-name="Kryon Esports vs MeatZn" tvg-logo="https://liquipedia.net/commons/images/thumb/e/ed/VALORANT_allmode.png/61px-VALORANT_allmode.png" group-title="Giờ Vàng",[18:00] 17/12 🎮 Kryon Esports vs MeatZn (Ngu) • VCT 2027: Pacific Kickoff - Last Chance [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1797441310_hd/1797441310_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-54b3b830ca29" tvg-name="New York Rangers vs Philadelphia Flyers" tvg-logo="https://static.flashscore.com/res/image/data/QB4GmWBr-nDR1Ewvl.png" group-title="Giờ Vàng",[19:30] 17/12 🎮 New York Rangers vs Philadelphia Flyers (Fin) • NHL [HLS]
+#EXTINF:-1 tvg-id="sport-82f1e0b88b2f" tvg-name="New York Rangers vs Philadelphia Flyers" tvg-logo="https://static.flashscore.com/res/image/data/QB4GmWBr-nDR1Ewvl.png" group-title="Giờ Vàng",[19:30] 17/12 🎮 New York Rangers vs Philadelphia Flyers (Fin) • NHL [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -1821,7 +1833,7 @@ https://pzhgifbkllliv.vcdn.cloud/1797213704_hd/1797213704_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://tntlrahk96liv.vcdn.cloud/1797213755_hd/1797213755_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-4080e83a93af" tvg-name="Vero Volley Nữ vs Fenerbahce Nữ" tvg-logo="https://static.flashscore.com/res/image/data/prWwhLwS-dbN3tce0.png" group-title="Giờ Vàng",[02:30] 18/12 🏐 Vero Volley Nữ vs Fenerbahce Nữ (Sún) • Champions League Nữ [HLS]
+#EXTINF:-1 tvg-id="sport-090117db7723" tvg-name="Vero Volley Nữ vs Fenerbahce Nữ" tvg-logo="https://static.flashscore.com/res/image/data/prWwhLwS-dbN3tce0.png" group-title="Giờ Vàng",[02:30] 18/12 🏐 Vero Volley Nữ vs Fenerbahce Nữ (Sún) • Champions League Nữ [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
@@ -1831,58 +1843,53 @@ https://pzhgifbkllliv.vcdn.cloud/1797213802_hd/1797213802_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://tntlrahk96liv.vcdn.cloud/1796731756_hd/1796731756_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-0288637e208e" tvg-name="Coruripe Al vs CS Sergipe" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh050ymd7o/image/small" group-title="XoilacXTH",🔴 [05:10] 17/12 ⚽ Coruripe Al vs CS Sergipe • Giao Hữu CLB [FLV]
+#EXTINF:-1 tvg-id="sport-f0b643805239" tvg-name="CD Mineros Potosi vs Club A.B.Boliviano" tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phpel2m2wd/image/small" group-title="XoilacXTH",🔴 [06:00] 17/12 ⚽ CD Mineros Potosi vs Club A.B.Boliviano • VĐQG Bolivia [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel36.flv?wsSecret=be12904235efa61af952b53dece3695c&wsABSTime=1797509756
-#EXTINF:-1 tvg-id="sport-63118e4be835" tvg-name="CD Mineros Potosi vs Club A.B.Boliviano" tvg-logo="https://imgts.sportpulseapiz.com/football/team/x7lm7phpel2m2wd/image/small" group-title="XoilacXTH",🔴 [06:00] 17/12 ⚽ CD Mineros Potosi vs Club A.B.Boliviano • VĐQG Bolivia [FLV]
-#EXTGRP:XoilacXTH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel37.flv?wsSecret=6156ce2d24df7160747d09100a3a9268&wsABSTime=1797509756
-#EXTINF:-1 tvg-id="sport-bdf7a3ab7538" tvg-name="Minas vs Sao Jose dos Campos" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhzyxr8k0/image/small" group-title="XoilacXTH",🔴 [04:30] 17/12 🏐 Minas vs Sao Jose dos Campos • SuperLiga [FLV]
-#EXTGRP:XoilacXTH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=76765b5904eebc4973e746b57d962dff&wsABSTime=1797509756
-#EXTINF:-1 tvg-id="sport-db13c6996680" tvg-name="Nữ Alianza Lima vs Nữ Deportivo Soan" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/jednm9vhnjnqyox/image/small" group-title="XoilacXTH",🔴 [05:30] 17/12 🏐 Nữ Alianza Lima vs Nữ Deportivo Soan • LNSV Women [FLV]
-#EXTGRP:XoilacXTH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=cd60791f634d529cb6a2eb8c365c63a8&wsABSTime=1797509756
-#EXTINF:-1 tvg-id="sport-307bc491549b" tvg-name="Nữ Osasco vs Nữ ABEL Moda Volei" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/gy0or58hvelrwzv/image/small" group-title="XoilacXTH",🔴 [07:00] 17/12 🏐 Nữ Osasco vs Nữ ABEL Moda Volei • Superliga Women [FLV]
-#EXTGRP:XoilacXTH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=5c098ca88eebdeed157f212a1c78cf1d&wsABSTime=1797509756
-#EXTINF:-1 tvg-id="sport-e5b8a9e4c466" tvg-name="Atl. Bucaramanga vs Ind. Santa Fe" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdeh71er510/image/small" group-title="XoilacXTH",[07:30] 17/12 ⚽ Atl. Bucaramanga vs Ind. Santa Fe • VĐQG Colombia [FLV]
+https://live1.quickscoreboardz.com/live/channel37.flv?wsSecret=45b791bdebc3c3ca9a0acc02f9de6280&wsABSTime=1797510675
+#EXTINF:-1 tvg-id="sport-e5b8a9e4c466" tvg-name="Atl. Bucaramanga vs Ind. Santa Fe" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdeh71er510/image/small" group-title="XoilacXTH",🔴 [07:30] 17/12 ⚽ Atl. Bucaramanga vs Ind. Santa Fe • VĐQG Colombia [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel22.flv
-#EXTINF:-1 tvg-id="sport-57e52d45c7cb" tvg-name="Atl. Bucaramanga vs Ind. Santa Fe" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdeh71er510/image/small" group-title="XoilacXTH",[07:30] 17/12 ⚽ Atl. Bucaramanga vs Ind. Santa Fe • VĐQG Colombia [FLV]
+#EXTINF:-1 tvg-id="sport-84cf56721c8d" tvg-name="Atl. Bucaramanga vs Ind. Santa Fe" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdeh71er510/image/small" group-title="XoilacXTH",🔴 [07:30] 17/12 ⚽ Atl. Bucaramanga vs Ind. Santa Fe • VĐQG Colombia [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797466556-0-0-b6c076661bca4b1a225841993a89f845
-#EXTINF:-1 tvg-id="sport-7d5ace79584c" tvg-name="Turks and Caicos Islands Women vs British Virgin Islands Women" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh5wxjmd7o/image/small" group-title="XoilacXTH",[08:00] 17/12 ⚽ Turks and Caicos Islands Women vs British Virgin Islands Women • Giao Hữu Quốc Tế [FLV]
+https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797467475-0-0-cf0532e735a88ecba110d6213c7944b7
+#EXTINF:-1 tvg-id="sport-7e382e117bd4" tvg-name="Minas vs Sao Jose dos Campos" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/yl5ergdhzyxr8k0/image/small" group-title="XoilacXTH",🔴 [04:30] 17/12 🏐 Minas vs Sao Jose dos Campos • SuperLiga [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel35.flv?wsSecret=3df71102de708501652e6dd09d12167d&wsABSTime=1797509756
-#EXTINF:-1 tvg-id="sport-c8f58765e2e8" tvg-name="Nữ Henan U18 vs Nữ Shanghai U18" tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkh3k41qg8n/image/small" group-title="XoilacXTH",[09:00] 17/12 ⚽ Nữ Henan U18 vs Nữ Shanghai U18 • National Youth Women [FLV]
+https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=9fe246e2481a9145b77eb243989c121b&wsABSTime=1797510675
+#EXTINF:-1 tvg-id="sport-3ae51a93f217" tvg-name="Nữ Alianza Lima vs Nữ Deportivo Soan" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/jednm9vhnjnqyox/image/small" group-title="XoilacXTH",🔴 [05:30] 17/12 🏐 Nữ Alianza Lima vs Nữ Deportivo Soan • LNSV Women [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=e715743e89c014632ce538e7cf43419a&wsABSTime=1797509756
+https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=6f6465896a2af57e2cb4031319ab9307&wsABSTime=1797510675
+#EXTINF:-1 tvg-id="sport-c34759045c10" tvg-name="Nữ Osasco vs Nữ ABEL Moda Volei" tvg-logo="https://imgts.sportpulseapiz.com/volleyball/team/gy0or58hvelrwzv/image/small" group-title="XoilacXTH",🔴 [07:00] 17/12 🏐 Nữ Osasco vs Nữ ABEL Moda Volei • Superliga Women [FLV]
+#EXTGRP:XoilacXTH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=3b59479c7e52a6c72be926d66d534e2f&wsABSTime=1797510675
+#EXTINF:-1 tvg-id="sport-9a0532e18071" tvg-name="Turks and Caicos Islands Women vs British Virgin Islands Women" tvg-logo="https://imgts.sportpulseapiz.com/football/team/6ypq3nh5wxjmd7o/image/small" group-title="XoilacXTH",[08:00] 17/12 ⚽ Turks and Caicos Islands Women vs British Virgin Islands Women • Giao Hữu Quốc Tế [FLV]
+#EXTGRP:XoilacXTH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+https://live1.quickscoreboardz.com/live/channel35.flv?wsSecret=a72bd4f69b6bf93315aa4254f88dfc77&wsABSTime=1797510676
+#EXTINF:-1 tvg-id="sport-b20575a4ea06" tvg-name="Nữ Henan U18 vs Nữ Shanghai U18" tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkh3k41qg8n/image/small" group-title="XoilacXTH",[09:00] 17/12 ⚽ Nữ Henan U18 vs Nữ Shanghai U18 • National Youth Women [FLV]
+#EXTGRP:XoilacXTH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=97213d1853ea8eb3d651c89d10e1d358&wsABSTime=1797510676
 #EXTINF:-1 tvg-id="sport-51919a1f31ca" tvg-name="Marathon vs CD Olimpia" tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgngvryk0/image/small" group-title="XoilacXTH",[09:00] 17/12 ⚽ Marathon vs CD Olimpia • VĐQG Honduras [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel23.flv
-#EXTINF:-1 tvg-id="sport-73b29b9a7695" tvg-name="Marathon vs CD Olimpia" tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgngvryk0/image/small" group-title="XoilacXTH",[09:00] 17/12 ⚽ Marathon vs CD Olimpia • VĐQG Honduras [FLV]
+#EXTINF:-1 tvg-id="sport-b64ca0724e61" tvg-name="Marathon vs CD Olimpia" tvg-logo="https://imgts.sportpulseapiz.com/football/team/pxwrxlhgngvryk0/image/small" group-title="XoilacXTH",[09:00] 17/12 ⚽ Marathon vs CD Olimpia • VĐQG Honduras [FLV]
 #EXTGRP:XoilacXTH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live3909.quarnexedgedelivery.com/livecdn/channel-23.flv?auth_key=3000001797466556-0-0-6c6bd18ef4826b52a5a29cdd3150196a
+https://live3909.quarnexedgedelivery.com/livecdn/channel-23.flv?auth_key=3000001797467475-0-0-d4fface6172252e40e09d63e967bd913
