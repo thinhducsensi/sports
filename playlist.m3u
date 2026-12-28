@@ -1,10 +1,6 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="playlist-update" tvg-name="🕒 Cập nhật 15:15 28/12" group-title="🕒 Cập nhật 15:15 28/12",🕒 Cập nhật 15:15 28/12
+#EXTINF:-1 tvg-id="playlist-update" tvg-name="🕒 Cập nhật 15:31 28/12" group-title="🕒 Cập nhật 15:31 28/12",🕒 Cập nhật 15:31 28/12
 http://127.0.0.1/
-#EXTINF:-1 tvg-id="sport-cfc7fae11238" tvg-name="WS Wanderers Women vs Canberra United Women" tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="Gà Vàng 33",🔴 [13:00] 28/12 ⚽ WS Wanderers Women vs Canberra United Women [HLS]
-#EXTGRP:Gà Vàng 33
-#EXTVLCOPT:http-referrer=https://gavang33.me/
-https://video.gvvsb.com/hls/output_v1.m3u8
 #EXTINF:-1 tvg-id="sport-6ffd2911ab55" tvg-name="Sydney FC vs Macarthur FC" tvg-logo="https://img.cltvap.cc/football/team/a0c772584c00e1b6efd1c421344cd005.png" group-title="Gà Vàng 33",🔴 [15:00] 28/12 ⚽ Sydney FC vs Macarthur FC (Gà Siêu Son) • Australia A-League [HLS]
 #EXTGRP:Gà Vàng 33
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -280,11 +276,11 @@ https://live05.gdidnxi.app/live/59444581_tsc.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://cola.tv/
 https://live05.wecile.app/live/59444581.flv
-#EXTINF:-1 tvg-id="sport-21dce1dd882e" tvg-name="Sydney FC vs CLB Macarthur" tvg-logo="https://img.cltvap.cc/football/team/c834bd71b717263c6b93a5b5c1bf1ec7.png!w80" group-title="CoLaTV",🔴 [15:00] 28/12 ⚽ Sydney FC vs CLB Macarthur • Giải vô địch quốc gia Úc [FLV]
+#EXTINF:-1 tvg-id="sport-542ebcbde2db" tvg-name="Sydney FC vs CLB Macarthur" tvg-logo="https://img.cltvap.cc/football/team/c834bd71b717263c6b93a5b5c1bf1ec7.png!w80" group-title="CoLaTV",🔴 [15:00] 28/12 ⚽ Sydney FC vs CLB Macarthur • Giải vô địch quốc gia Úc [FLV]
 #EXTGRP:CoLaTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://cola.tv/
-https://play2.ubiutpp.com/live/11101881330_1994826858.flv?txSecret=6b2da6c040dcedac0eec0ff5cac8fc5e&txTime=6B3228A3&t=1798445715505
+https://play2.ubiutpp.com/live/11101881330_1994826858.flv?txSecret=fcc2e04351fbde86621ccdf89b79cc03&txTime=6B322C2B&t=1798446619747
 #EXTINF:-1 tvg-id="sport-791afbbfbdce" tvg-name="Arema Malang vs Persita" tvg-logo="https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80" group-title="CoLaTV",🔴 [15:30] 28/12 ⚽ Arema Malang vs Persita (BLV REDBULL) • Giải bóng đá Liga 1 Indonesia [HLS]
 #EXTGRP:CoLaTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -300,6 +296,11 @@ https://live05.gdidnxi.app/live/49572724_tsc.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://cola.tv/
 https://live05.wecile.app/live/49572724.flv
+#EXTINF:-1 tvg-id="sport-d53cbc5c576a" tvg-name="Arema Malang vs Persita" tvg-logo="https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80" group-title="CoLaTV",🔴 [15:30] 28/12 ⚽ Arema Malang vs Persita • Giải bóng đá Liga 1 Indonesia [FLV]
+#EXTGRP:CoLaTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://cola.tv/
+https://play.ubiutpp.com/live/112587869089_235099964.flv?txSecret=418193ec02ffc6ef4a405cbba3c97c44&txTime=6B322C2B&t=1798446619746
 #EXTINF:-1 tvg-id="sport-e48d052a6287" tvg-name="Cong An Ha Noi U19 vs Thanh Hoa U19" tvg-logo="https://img.cltvap.cc/football/team/9f178b01ba7de64be56f17ce63381fc2.png!w80" group-title="CoLaTV",[17:00] 28/12 ⚽ Cong An Ha Noi U19 vs Thanh Hoa U19 (BLV SAMURAI) • Giải vô địch bóng đá U19 Việt Nam [HLS]
 #EXTGRP:CoLaTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
@@ -867,18 +868,18 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
 #EXTGRP:Chuối Chiên
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="sport-7c18e4a9ffc8" tvg-name="Arema FC vs PSM Makassar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png" group-title="Chuối Chiên",[15:30] 28/12 ⚽ Arema FC vs PSM Makassar (Chuối Lá) • VĐQG Indonesia [HLS]
-#EXTGRP:Chuối Chiên
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="sport-9f3bbd6d66b6" tvg-name="Arema FC vs PSM Makassar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png" group-title="Chuối Chiên",[15:30] 28/12 ⚽ Arema FC vs PSM Makassar (Chuối Lá) • VĐQG Indonesia [HLS]
+#EXTINF:-1 tvg-id="sport-9f3bbd6d66b6" tvg-name="Arema FC vs PSM Makassar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png" group-title="Chuối Chiên",🔴 [15:30] 28/12 ⚽ Arema FC vs PSM Makassar (Chuối Lá) • VĐQG Indonesia [HLS]
 #EXTGRP:Chuối Chiên
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="sport-fae3501bf2ca" tvg-name="Arema FC vs PSM Makassar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png" group-title="Chuối Chiên",[15:30] 28/12 ⚽ Arema FC vs PSM Makassar (Chuối Lá) • VĐQG Indonesia [FHD • HLS]
+#EXTINF:-1 tvg-id="sport-fae3501bf2ca" tvg-name="Arema FC vs PSM Makassar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png" group-title="Chuối Chiên",🔴 [15:30] 28/12 ⚽ Arema FC vs PSM Makassar (Chuối Lá) • VĐQG Indonesia [FHD • HLS]
 #EXTGRP:Chuối Chiên
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
+#EXTINF:-1 tvg-id="sport-7c18e4a9ffc8" tvg-name="Arema FC vs PSM Makassar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134615_6b83f5fd.png" group-title="Chuối Chiên",🔴 [15:30] 28/12 ⚽ Arema FC vs PSM Makassar (Chuối Lá) • VĐQG Indonesia [HLS]
+#EXTGRP:Chuối Chiên
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
 #EXTINF:-1 tvg-id="sport-1b3929d26b8b" tvg-name="Warin Chamrap vs Romklao United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132633_72f0bbb2.png" group-title="Chuối Chiên",[18:00] 28/12 ⚽ Warin Chamrap vs Romklao United (Chuối Nhỏ) • FA Cup [HLS]
 #EXTGRP:Chuối Chiên
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
@@ -982,7 +983,7 @@ https://pzhgifbkllliv.vcdn.cloud/1798443676_hd/1798443676_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
 https://pzhgifbkllliv.vcdn.cloud/1798381480_hd/1798381480_hd@720p.m3u8
-#EXTINF:-1 tvg-id="sport-c54eca4ec7ec" tvg-name="Kheybar Khorramabad vs Esteghlal Tehran" tvg-logo="https://images.keovip88.net/images/teams/kheybar-khorramabad.png" group-title="Giờ Vàng",[19:00] 29/12 ⚽ Kheybar Khorramabad vs Esteghlal Tehran (Hấu) • VĐQG Iran [HLS]
+#EXTINF:-1 tvg-id="sport-29ffc814d14f" tvg-name="Kheybar Khorramabad vs Esteghlal Tehran" tvg-logo="https://images.keovip88.net/images/teams/kheybar-khorramabad.png" group-title="Giờ Vàng",[19:00] 29/12 ⚽ Kheybar Khorramabad vs Esteghlal Tehran (Hấu) • VĐQG Iran [HLS]
 #EXTGRP:Giờ Vàng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://giovang.org/
